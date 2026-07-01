@@ -16,3 +16,6 @@
 [submodule "TI0145-redes-de-computadores-1/lab-05-socket/shellstation"]
 	path = TI0145-redes-de-computadores-1/lab-05-socket/shellstation
 	url = https://github.com/kelvinleandro/shellstation.git
+[submodule "TI0093-aquisicao-de-biossinais/src"]
+	path = TI0093-aquisicao-de-biossinais/src
+	url = https://github.com/kelvinleandro/biosignals.git
