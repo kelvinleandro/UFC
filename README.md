@@ -52,4 +52,4 @@ Trabalhos/projetos de disciplinas durante minha graduação em Engenharia de Com
 ## 9º semestre
 
 - [Aquisição de Biossinais](./TI0093-aquisicao-de-biossinais/)
-- Reconhecimento de Padrões
+- [Reconhecimento de Padrões](./TI0097-reconhecimento-de-padroes/)
